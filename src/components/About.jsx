@@ -29,7 +29,7 @@ const About = () => {
             <img
               className="rounded-2xl shadow-2xl border border-blue-400/20"
               alt="Dhruv Singh Rajpoot - Web Developer"
-              src="/images/"
+              src="\images\about.jpg"
             />
           </motion.div>
 
