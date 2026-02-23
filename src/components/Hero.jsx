@@ -88,7 +88,7 @@ const Hero = () => {
               className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-6 text-base"
             >
               <a
-                href="/resume/Dhruv-Resume.pdf"
+                href="/resume/Dhruv_Resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
               >
