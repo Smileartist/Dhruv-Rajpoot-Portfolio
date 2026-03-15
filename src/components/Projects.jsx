@@ -15,11 +15,21 @@ const Projects = () => {
         'Supabase',
         'PostgreSQL',
         'Vite',
-        'Tailwind CSS'
+        'Tailwind CSS',
+        'AI microservice'
       ],
       date: 'Ongoing',
-      demoLink: 'https://smile-artist.vercel.app',
+      demoLink: 'https://app.smileartist.org',
       githubLink: 'https://github.com/Smileartist/smileartist-frontend'
+    },
+    {
+      title: 'Role Fit - AI-powered resume tailoring platform',
+      description:
+        'RoleFit is designed to help job seekers apply faster by automatically aligning their resume with job requirements and improving ATS compatibility.',
+      technologies: ['Next.js', 'OpenAI', 'Supabase', 'PostgreSQL', 'Plasmo-react', 'Tailwind CSS'],
+      date: 'Ongoing',
+      demoLink: 'https://rolefitai.smileartist.org',
+      githubLink: 'https://github.com/Smileartist/RoleFit'
     },
     {
       title: 'Kharcha-Paani — Personal Finance Tracker',
@@ -28,13 +38,22 @@ const Projects = () => {
       technologies: [
         'React',
         'Vite',
-        'Supabase',
-        'PostgreSQL',
+        'Firebase',
+        'Firestore',
         'Tailwind CSS'
       ],
       date: 'Ongoing',
-      demoLink: 'https://kharcha-paani.vercel.app',
+      demoLink: 'https://app.kharcha-paani.smileartist.org',
       githubLink: 'https://github.com/Smileartist/Kharcha-Paani'
+    },
+    {
+      title: 'Prompt AI - AI-powered prompt engineering platform and library',
+      description:
+        'PromptVault is a small AI-powered productivity tool designed to help users generate, organize, and manage AI prompts The application converts simple user ideas into structured prompts, automatically categorizes them using AI, and stores them in a searchable prompt library.',
+      technologies: ['React', 'Vite', 'Firebase', 'Firestore', 'Tailwind CSS', 'OpenAI', 'Python', 'Flask API'],
+      date: 'Ongoing',
+      demoLink: 'https://promptai.smileartist.org',
+      githubLink: 'https://github.com/Smileartist/PromptAI'
     },
     {
       title: 'Secure Steps — Real-Time Safety App',
@@ -42,9 +61,10 @@ const Projects = () => {
         'Built geolocation-based safety platform with real-time risk zone reporting. Implemented SOS system storing live GPS coordinates in Firestore. Integrated interactive mapping and contact management workflow. Designed community-driven alert and reporting system.',
       technologies: ['JavaScript', 'Firebase', 'Firestore', 'Leaflet.js'],
       date: 'Ongoing',
-      demoLink: 'https://secure-steps-smile-artists-projects.vercel.app',
+      demoLink: 'https://securesteps.smileartist.org',
       githubLink: 'https://github.com/Smileartist/secure-steps'
     }
+
   ];
 
   return (

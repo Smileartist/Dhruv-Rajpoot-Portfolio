@@ -23,8 +23,8 @@ function App() {
         <Hero />
         <About />
         <Projects />
-        <Education />
         <Skills />
+        <Education />
         <Contact />
       </main>
       <Footer />

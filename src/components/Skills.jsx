@@ -20,6 +20,11 @@ const Skills = () => {
       skills: ['PostgreSQL', 'Supabase', 'Firebase Firestore']
     },
     {
+      title: 'Languages',
+      icon: Database,
+      skills: ['JavaScript', 'Python', 'Java', 'HTML', 'CSS', 'TypeScript']
+    },
+    {
       title: 'Tools',
       icon: Wrench,
       skills: ['Git', 'AWS', 'Cline', 'Cursor']

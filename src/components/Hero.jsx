@@ -6,7 +6,7 @@ import { Button } from '@/components/ui/button';
 const Hero = () => {
   return (
     <section className="min-h-screen flex items-center justify-center pt-20 px-4 relative overflow-hidden">
-      
+
       {/* Background gradient */}
       <div className="absolute inset-0 bg-gradient-to-br from-blue-950/50 via-slate-950 to-slate-950"></div>
 
@@ -88,12 +88,12 @@ const Hero = () => {
               className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-6 text-base"
             >
               <a
-                href="/resume/Dhruv_Resume.pdf"
+                href="/resume/MyResume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-              <Eye className="mr-2" size={20} />
-              View Resume
+                <Eye className="mr-2" size={20} />
+                View Resume
               </a>
             </Button>
 
@@ -120,20 +120,20 @@ const Hero = () => {
             className="flex gap-4"
           >
             {[{
-                Icon: Github,
-                href: 'https://github.com/Smileartist',
-                external: true,
-              },
-              {
-                Icon: Linkedin,
-                href: 'https://www.linkedin.com/in/smileartist',
-                external: true,
-              },
-              {
-                Icon: Mail,
-                href: 'https://mail.google.com/mail/?view=cm&fs=1&to=dhruvsinghrajpoot70@gmail.com',
-                external: true,
-              },
+              Icon: Github,
+              href: 'https://github.com/Smileartist',
+              external: true,
+            },
+            {
+              Icon: Linkedin,
+              href: 'https://www.linkedin.com/in/smileartist',
+              external: true,
+            },
+            {
+              Icon: Mail,
+              href: 'https://mail.google.com/mail/?view=cm&fs=1&to=dhruvsinghrajpoot70@gmail.com',
+              external: true,
+            },
             ].map(({ Icon, href, external }, index) => (
               <motion.a
                 key={index}
